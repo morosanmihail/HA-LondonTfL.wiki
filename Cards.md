@@ -28,6 +28,8 @@ Random, yes, but it works as a decent visualiser of all upcoming times.
 
 ![Example of Upcoming Media Card](https://github.com/morosanmihail/HA-LondonTfL/blob/main/images/upcoming_media_2.png?raw=true)
 
+## Code sample
+
 For reference, this also uses `card-mod` to make it look slightly nicer with the less information provided.
 
 ```
