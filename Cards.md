@@ -1,10 +1,5 @@
 # HASL Departure Card
 
-## RECENT UPDATE (18th of January 2025)
-
-A recent change to HASL Departure cards has resulted in it not showing HA-LondonTfL options when creating the card via the UI editor.
-You can override this by filling in the entity manually in YAML editing mode.
-
 ## Info
 
 Recently added, but not thoroughly tested, is support for the [HASL Departure Lovelace Card](https://github.com/hasl-sensor/lovelace-hasl-departure-card).
