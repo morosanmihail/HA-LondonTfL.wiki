@@ -2,7 +2,7 @@
 
 ## Info
 
-Recently added, but not thoroughly tested, is support for the [HASL Departure Lovelace Card](https://github.com/hasl-sensor/lovelace-hasl-departure-card).
+Given the developer's kindness, the [HASL Departure Lovelace Card](https://github.com/hasl-sensor/lovelace-hasl-departure-card) works with HA-LondonTfL!
 
 ![Example of HASL Card](https://github.com/morosanmihail/HA-LondonTfL/blob/main/images/hasl_card.png?raw=true)
 
@@ -22,6 +22,41 @@ hide_departed: true
 show_departed_offeset: 5
 show_updated: true
 tap_action: info
+```
+
+## Example using line colours
+
+<img width="961" height="600" alt="image" src="https://github.com/user-attachments/assets/50595f1b-2c45-4a62-9b1e-77b716af7f6a" />
+
+You will need to install `card-mod` for this.
+
+```
+type: custom:hasl4-departure-card
+title: ""
+entities:
+  - sensor.london_tfl_dlr_940gzzdlcgt
+show_entity_name: true
+show_header: true
+show_icon: true
+show_departures: true
+direction: 0
+max_departures: 5
+hide_departed: true
+show_departed_offeset: 5
+show_updated: true
+tap_action: info
+card_mod:
+  style: |
+    ha-card {
+      border-left: 5px solid rgb(
+        {{ state_attr(config.entities[0], 'line_colours')['r'] | int }},
+        {{ state_attr(config.entities[0], 'line_colours')['g'] | int }},
+        {{ state_attr(config.entities[0], 'line_colours')['b'] | int }}
+      );
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
 ```
 
 ## Pre 3.2.0 Code sample
