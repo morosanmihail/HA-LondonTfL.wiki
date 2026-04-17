@@ -1,7 +1,9 @@
 ## Introduction
 
 Simple Home Assistant sensor to retrieve departures from Transport for London stations.
-Each station creates its own sensor.
+Each station creates its own sensors.
+
+The 3 sensors created, for each station, represent: real-time information from TfL, scheduled information from TfL, and a fusion of the previous two.
 
 ## Installation
 
