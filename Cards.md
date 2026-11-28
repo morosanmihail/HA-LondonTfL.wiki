@@ -47,14 +47,18 @@ show_updated: true
 tap_action: info
 card_mod:
   style: |
+    {% set c = state_attr(config.entities[0], 'line_colours') %}
     ha-card {
       border-left: 5px solid rgb(
-        {{ state_attr(config.entities[0], 'line_colours')['r'] | int }},
-        {{ state_attr(config.entities[0], 'line_colours')['g'] | int }},
-        {{ state_attr(config.entities[0], 'line_colours')['b'] | int }}
+        {{ c['r'] | int }},
+        {{ c['g'] | int }},
+        {{ c['b'] | int }}
       );
       border-radius: 10px;
       overflow: hidden;
+    }
+    .line-icon {
+      background-color: rgb({{ c['r'] | int }}, {{ c['g'] | int }}, {{ c['b'] | int }}) !important;
     }
 
 ```
