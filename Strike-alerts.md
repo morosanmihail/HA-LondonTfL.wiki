@@ -52,7 +52,7 @@ content: |
   {% endfor %}
 ```
 
-<img src="images/strike_card.png" alt="Strike list card on a strike day" width="420">
+![Strike list card on a strike day](https://github.com/morosanmihail/HA-LondonTfL/blob/main/images/strike_card.png?raw=true)
 
 *On a strike day: each line's live status, then the announced strikes (cropped after the first; the 19–20 December strike follows in the same format).*
 
@@ -70,8 +70,7 @@ cards:
     entity: binary_sensor.london_tfl_strike_within_7_days
     name: Strike this week
 ```
-
-<img src="images/strike_tiles.png" alt="Strike today and strike this week tiles" width="500">
+![Strike today and strike this week tiles](https://github.com/morosanmihail/HA-LondonTfL/blob/main/images/strike_tiles.png?raw=true)
 
 ### Notification example
 
