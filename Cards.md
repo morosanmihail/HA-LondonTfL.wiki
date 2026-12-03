@@ -63,6 +63,13 @@ card_mod:
 
 ```
 
+## Community examples
+
+[@julianlawson's dashboard sensors and chips](https://github.com/morosanmihail/HA-LondonTfL/issues/71#issuecomment-7258622221)
+
+<img width="624" height="56" alt="image" src="https://github.com/user-attachments/assets/d2e5c661-5383-4edb-a2fd-f6c8975ae3fb" />
+
+
 ## Pre 3.2.0 Code sample
 
 ```
